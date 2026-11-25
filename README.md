@@ -30,7 +30,39 @@ jupyter lab
 
 Abre un notebook de `notebooks/mes1/` en Colab (*Archivo → Abrir cuaderno → GitHub*) y corre la primera celda: instala las librerías, clona el repositorio y deja `hepss` importable. Si trabajas en un fork, cambia `REPO_URL` en esa celda por la URL de tu fork.
 
-Ruta elegida: _(completar en la semana 0)_
+
+## Entorno de trabajo — Mes 1
+
+### Ruta seleccionada
+
+Se eligió la ruta A: desarrollo local en Windows mediante
+Anaconda y Visual Studio Code.
+
+### Instalación del entorno
+
+1. Clonar el repositorio:
+
+   git clone https://github.com/RREYESAL/Hands_on_SSIPN
+
+2. Entrar al directorio del proyecto:
+
+   cd Hands_on_SSIPN
+
+3. Crear el entorno con las dependencias del proyecto:
+
+   conda env create -f environment-windows.yml
+
+4. Activar el entorno:
+
+   conda activate hep-ss
+
+### Ejecución de notebooks
+
+Los notebooks se encuentran en `notebooks/mes1/`.
+
+Se utiliza Visual Studio Code con las extensiones Python
+y Jupyter, seleccionando el entorno `hep-ss` como kernel.
+
 
 ## Cómo trabajar
 
